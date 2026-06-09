@@ -1,0 +1,28 @@
+{
+  "name": "kindle-dashboard",
+  "version": "1.0.0",
+  "description": "Kindle Paperwhite 日常显示面板系统",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "push-ccusage": "node push-ccusage.js",
+    "push-ccusage:local": "node push-ccusage.js http://localhost:3000"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "node-schedule": "^2.1.1",
+    "body-parser": "^1.20.2"
+  },
+  "keywords": [
+    "kindle",
+    "dashboard",
+    "e-ink",
+    "weather",
+    "calendar"
+  ],
+  "author": "SOLO",
+  "license": "MIT",
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}

@@ -1,0 +1,28 @@
+# Render 部署配置
+# 文档：https://render.com/docs/blueprint-spec
+
+services:
+  - type: web
+    name: kindle-dashboard
+    runtime: node
+    plan: free  # 免费实例
+    region: singapore  # 离中国最近的区域
+    branch: main
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/health  # 健康检查端点
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        generateValue: true  # Render 自动分配端口
+      - key: PUSH_SECRET
+        sync: false  # 在 Render Dashboard 中手动输入推送密钥
+      - key: AI_API_KEY
+        sync: false  # 在 Dashboard 中手动输入 AI API 密钥
+      - key: AI_BASE_URL
+        value: https://wishub-x6.ctyun.cn/v1
+      - key: AI_MODEL
+        value: GLM-5
+      - key: KEEP_ALIVE
+        value: true  # 启用自 ping 防休眠

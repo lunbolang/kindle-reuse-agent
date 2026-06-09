@@ -1,0 +1,15 @@
+{
+  "location": "北京",
+  "timezone": "Asia/Shanghai",
+  "baziInfo": "喜木火，忌金水。日主为丙火，生于卯月，木旺火相。",
+  "dietPrompt": "你是一位结合中医养生和中国传统风俗的健康顾问。请根据当天的黄历信息（天干地支、节气、值神等），结合中医养生理论，给出当天的饮食建议。建议要简洁实用，不超过200字。格式要求：\n【今日饮食建议】\n1. 推荐食材：（结合节气和五行）\n2. 推荐菜式：\n3. 注意事项：",
+  "clothingPrompt": "你是一位精通八字命理和五行学说的生活顾问。请根据用户的八字喜忌和当天的天干地支，给出当天的穿衣颜色、配饰和注意事项建议。建议要简洁实用，不超过200字。格式要求：\n【今日穿衣建议】\n1. 推荐颜色：（结合五行喜忌）\n2. 推荐配饰：\n3. 注意事项：",
+  "codexTokenPath": "",
+  "claudeCodeTokenPath": "",
+  "refreshInterval": 60,
+  "showWeather": true,
+  "showHuangli": true,
+  "showDiet": true,
+  "showClothing": true,
+  "showTokenUsage": true
+}
